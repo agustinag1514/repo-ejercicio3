@@ -1,0 +1,88 @@
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+header{
+    text-align: center;
+    border-bottom: 0.1rem solid black;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 2vh;
+    background-color: bisque;
+}
+
+.Indice{
+    width: 80%;
+    height: 30vh;
+    margin: 0 auto;
+    border: 0.1rem solid black;
+}
+
+.receta1, .receta2, .receta3, .receta4{
+    width: 80%;
+    height: 100vh;
+    margin: 0 auto;
+}
+
+.receta1{
+    margin-top: 5rem;
+    font-size: larger;
+    height: 100vh;
+    border: 0.1rem solid black;
+    background-color: lightblue;
+    border-radius: 1.8rem;
+}
+
+.receta2{
+    margin-top: 5rem;
+    font-size: larger;
+    height: 100vh;
+    border: 0.1rem solid black;
+    background-color: lightgoldenrodyellow;
+    border-radius: 1.8rem;
+}
+
+.receta3{
+    margin-top: 5rem;
+    font-size: larger;
+    height: 100vh;
+    border: 0.1rem solid black;
+    background-color: lightcyan;
+    border-radius: 1.8rem;
+}
+
+.receta4{
+    margin-top: 5rem;
+    font-size: larger;
+    height: 100vh;
+    border: 0.1rem solid black;
+    background-color: lightgrey;
+    border-radius: 1.8rem;
+}
+
+.encabezado-receta01, .encabezado-receta02, .encabezado-receta03, .encabezado-receta04{
+    display: flex;
+    justify-content: space-between; /* uno a la izq otro a la derecha*/
+    align-items: center;
+}
+
+h2{
+    margin-left: 2rem;
+}
+
+p{
+    margin-left: 1rem;
+}
+
+.indice_receta{
+    margin-right: 2rem;
+    font-size: xx-large;
+
+}

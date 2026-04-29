@@ -1,0 +1,122 @@
+body{
+    
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+main{
+    width: 80%;
+    min-height: 100%;
+    margin: 0 auto;
+}
+
+.pasos, .pasos2, .pasos3{
+ 
+    margin-top: 2rem;
+    background-color: lightgray;
+    border: 0.3rem solid black;
+    border-top-left-radius: 2rem;
+    border-bottom-right-radius: 2rem;
+}
+
+.pasos{
+   
+    margin-top: 2rem;
+}
+
+.pasos2{
+    margin-bottom: 1rem;
+}
+
+header{
+    text-align: center;
+    border-bottom: 0.1rem solid black;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: bisque;
+}
+
+h1{
+    text-align: center;
+}
+
+img{
+   display: block;
+   margin: 0 auto;
+}
+
+footer{
+    background-color: bisque;
+    border-top: 0.1rem solid black;
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+}
+
+.campo{
+   
+    margin-top: 1rem;
+}
+
+form{
+    margin: 2rem auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border: 0.1rem solid black;
+    width: 80%;
+    align-items: center;
+}
+
+label {
+  display: inline-block;
+  width: 4rem;
+  margin-left: 2rem;
+}
+
+input {
+  width: 10rem;
+}
+
+textarea {
+  width: 10rem;
+  height: 3rem;
+}
+
+.botones{
+    border: none;
+    color: white;
+    padding: 1rem 2rem;
+    cursor: pointer;
+    border-radius: 5px;
+    margin: 5rem;
+
+}
+.boton_enviar{
+    background-color: #04aa6d;
+}
+
+.boton_enviar:hover{
+    background-color: #46a049;
+}
+
+.boton_cancelar{
+    background-color: #f44336;
+}
+
+.boton_cancelar:hover{
+    background-color: #da190b;
+}
+
+a{
+    text-decoration: none;
+    color:  black;
+}
+
+a:hover{
+    color: lightblue;
+}
+

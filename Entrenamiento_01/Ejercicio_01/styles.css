@@ -1,0 +1,60 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.encabezado{
+    font-size: large;
+    margin-left: 3rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+html, body{
+    height: 100%;
+}
+
+main{
+    width: 80%;
+    min-height: 100%;
+    margin: 0 auto;
+    border: 0.1rem solid black;
+}
+
+body{
+    overflow-x: hidden;
+}
+
+.perfil{
+    margin-top: 2rem;
+}
+
+.imagen img{
+    width: 15rem;
+    height: 15rem;
+    object-fit: cover;
+    margin-top: 2rem;
+    margin-right: 3rem;
+    border: 0.2rem solid black;
+    border-radius: 1.8rem;
+}
+
+.empresas{
+    margin-top: 3rem;
+}
+
+.estudios{
+    margin-top: 2rem;
+}
+
+ul{
+    margin-left: 2rem;
+}
+
+li{
+    margin-bottom: 0.5rem;
+}
+
+p {
+    margin-left: 2rem;
+}
